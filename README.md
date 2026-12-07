@@ -11,11 +11,11 @@
 
 Backend <br/> <img src="https://skillicons.dev/icons?i=java,spring,mysql&theme=light" />
 
-Frontend <br/> <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite&theme=light" />
+Frontend <br/> <img src="https://skillicons.dev/icons?i=react,js,html,css,vite&theme=light" />
 
 Data <br/> <img src="https://skillicons.dev/icons?i=python&theme=light" />
 
-DevOps & Tools <br/> <img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,git,github,idea,vscode&theme=light" />
+DevOps & Tools <br/> <img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode&theme=light" />
 
 <br/>
 📂 Projects
