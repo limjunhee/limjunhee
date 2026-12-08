@@ -28,6 +28,7 @@ Infra : AWS EC2 + Docker, Nginx, Amazon RDS, GitHub Actions(CI)
 주요 기능 : 리그 생성·초대 코드 참가, 랭크 자동 수집 스케줄러, 주간 랭킹·명예의 전당, 점수 이력 그래프
 <a href="https://github.com/limjunhee/lpranking"> <img src="https://github-stats-extended.vercel.app/api/pin/?username=limjunhee&repo=lpranking&show_owner=false&theme=transparent" /> </a>
 </br>
+</br>
 🩺 OnCare Schedule — 방문요양 인력 배정 플랫폼 (4인 팀 프로젝트)
 
 방문요양 서비스에서 요양보호사 배정과 일정 관리를 돕는 웹 플랫폼
