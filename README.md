@@ -21,12 +21,13 @@ DevOps & Tools <br/> <img src="https://skillicons.dev/icons?i=aws,docker,git,git
 📂 Projects
 🏆 LPRanking — 롤 친구 랭킹 리그 (개인 프로젝트)
 
-친구들끼리 리그를 만들고 Riot ID를 등록하면, 솔로랭크 정보를 5분마다 수집해 주간 점수 상승량·티어 순위를 보여 주는 서비스
+유저들끼리 리그를 만들고 Riot ID를 등록하면, 솔로랭크 정보를 5분마다 수집해 주간 점수 상승량·티어 순위를 보여 주는 서비스
 
 Stack : Java 25, Spring Boot 4, Spring Security(JWT), JPA, MySQL, React, Tailwind CSS, Recharts
 Infra : AWS EC2 + Docker, Nginx, Amazon RDS, GitHub Actions(CI)
 주요 기능 : 리그 생성·초대 코드 참가, 랭크 자동 수집 스케줄러, 주간 랭킹·명예의 전당, 점수 이력 그래프
 <a href="https://github.com/limjunhee/lpranking"> <img src="https://github-stats-extended.vercel.app/api/pin/?username=limjunhee&repo=lpranking&show_owner=false&theme=transparent" /> </a>
+</br>
 🩺 OnCare Schedule — 방문요양 인력 배정 플랫폼 (4인 팀 프로젝트)
 
 방문요양 서비스에서 요양보호사 배정과 일정 관리를 돕는 웹 플랫폼
