@@ -35,7 +35,15 @@ Stack : Spring Boot, React
 담당 : Git 브랜치 취합·병합 관리, 로그인 · 이메일 인증 구현
 🔗 Repository
 <br/>
-📊 GitHub Stats
-<p align="center"> <img height="165" src="https://github-stats-extended.vercel.app/api?username=limjunhee&show_icons=true&hide_border=true&theme=transparent" /> <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=limjunhee&layout=compact&hide_border=true&theme=transparent" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=limjunhee&hide_border=true&hide_rank=true&theme=transparent" /> </p> <br/>
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=limjunhee&show_icons=true&hide_border=true&hide_rank=true&theme=transparent" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=limjunhee&layout=compact&hide_border=true&theme=transparent" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=limjunhee&hide_border=true&theme=transparent" />
+</p>
+<br/>
 📫 Contact
 <!-- 아래 '여기에_...' 부분만 본인 정보로 바꾸세요. 안 쓰는 줄은 지워도 됩니다. --> <a href="mailto:여기에_이메일"> <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /> </a> <a href="여기에_블로그_주소"> <img src="https://img.shields.io/badge/Blog-20C997?style=for-the-badge&logo=velog&logoColor=white" /> </a> <a href="여기에_포트폴리오_주소"> <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white" /> </a> <!-- 하단 배너 --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=100&section=footer" width="100%" />
