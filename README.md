@@ -46,4 +46,10 @@ Stack : Spring Boot, React
 </p>
 <br/>
 📫 Contact
-<!-- 아래 '여기에_...' 부분만 본인 정보로 바꾸세요. 안 쓰는 줄은 지워도 됩니다. --> <a href="mailto:여기에_이메일"> <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /> </a> <a href="여기에_블로그_주소"> <img src="https://img.shields.io/badge/Blog-20C997?style=for-the-badge&logo=velog&logoColor=white" /> </a> <a href="여기에_포트폴리오_주소"> <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white" /> </a> <!-- 하단 배너 --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=100&section=footer" width="100%" />
+<!-- 아래 '여기에_...' 부분만 본인 정보로 바꾸세요. 안 쓰는 줄은 지워도 됩니다. --> 
+<a href="mailto:ski725400@gmail.com"> <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /> </a> 
+<!-- <a href="여기에_블로그_주소"> <img src="https://img.shields.io/badge/Blog-20C997?style=for-the-badge&logo=velog&logoColor=white" /> </a> 
+<a href="여기에_포트폴리오_주소"> <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white" /> </a>  -->
+
+<!-- 하단 배너 --> 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=100&section=footer" width="100%" />
