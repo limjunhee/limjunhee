@@ -1,7 +1,5 @@
 <!-- 상단 배너 --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=180&section=header&text=LIM%20JUNHEE&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer&descAlignY=58" width="100%" />
-👋 About Me
-
-안녕하세요, 책임감과 열정을 탑재한 개발자 임준희입니다!
+<h2>안녕하세요, 책임감과 열정을 탑재한 개발자 임준희입니다!</h2>
 
 🌱 Java · Spring Boot 기반 백엔드 개발을 중심으로 공부하고 있습니다.
 🤝 팀 프로젝트에서 Git 브랜치 취합·병합을 맡아 협업 흐름을 관리해 왔습니다.
